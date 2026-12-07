@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["HC8X4PJH8R.io.palia.app"],
+        "components": [
+          { "/": "/palia-site/rejoindre*", "comment": "Invitations PALia (cercles et défis partagés)" }
+        ]
+      }
+    ]
+  }
+}
